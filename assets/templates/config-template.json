@@ -1,0 +1,36 @@
+{
+  "cycle_name": "2026年上半年",
+  "cycle_start": "2026-01-01",
+  "cycle_end": "2026-06-30",
+  "company_name": "示例公司",
+  "industry": "互联网",
+  "company_stage": "成长期",
+  "total_should_participate": 0,
+  "grade_system": {
+    "grades": ["S", "A", "B", "C", "D"],
+    "target_distribution": {
+      "S": 10,
+      "A": 40,
+      "B": 40,
+      "C": 8,
+      "D": 2
+    }
+  },
+  "departments": [
+    "产品部",
+    "研发部",
+    "市场部",
+    "销售部",
+    "运营部",
+    "人事部",
+    "财务部",
+    "行政部"
+  ],
+  "field_mapping": {
+    "performance_grade": ["绩效等级", "等级", "final_grade", "评级"],
+    "department": ["部门", "所属部门", "团队"],
+    "employee_id": ["员工ID", "工号", "员工编号"]
+  },
+  "report_audience": "管理层",
+  "report_format": "飞书文档"
+}
